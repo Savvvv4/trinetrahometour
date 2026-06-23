@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trinetra Habitat — Your New Home Awaits</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="htour.css" />
+</head>
+<body>
+
+  <!-- ========================================
+       NAVIGATION
+  ======================================== -->
+  <nav class="navbar">
+    <div class="nav-logo">Trinetra Habitat</div>
+    <ul class="nav-links">
+      <li><a href="#video-tour">Video Tour</a></li>
+      <li><a href="#photos">Photos</a></li>
+      <li><a href="#amenities">Amenities</a></li>
+      <li><a href="#enquire" class="nav-cta">Enquire Now</a></li>
+    </ul>
+    <!-- Hamburger for mobile -->
+    <button class="hamburger" id="hamburger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#video-tour" onclick="closeMobileMenu()">Video Tour</a></li>
+      <li><a href="#photos" onclick="closeMobileMenu()">Photos</a></li>
+      <li><a href="#amenities" onclick="closeMobileMenu()">Amenities</a></li>
+      <li><a href="#enquire" onclick="closeMobileMenu()">Enquire Now</a></li>
+    </ul>
+  </div>
+
+
+  <!-- ========================================
+       HERO SECTION
+  ======================================== -->
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+
+    <!-- Replace the src below with your own hero image -->
+    <img
+      src="https://res.cloudinary.com/dmahbunml/image/upload/v1782223772/Hero_2_ho2vql.jpg"
+      alt="Trinetra Habitat apartment"
+      class="hero-bg"
+    />
+
+    <div class="hero-content">
+      <p class="hero-eyebrow">Available for Rent</p>
+      <h1 class="hero-title">Trinetra Habitat</h1>
+      <p class="hero-subtitle">A warm apartment where every corner feels like home.</p>
+      <div class="hero-meta">
+        <span>📍 Madangir Village, South Delhi</span>   <!-- Replace with your actual location -->
+        <span>🛏 2 BHK</span>             <!-- Replace with actual details -->
+        <span>📐 950 sq ft</span>          <!-- Replace with actual area -->
+        <span>💰 ₹40,000/month + ₹8/unit Electricity </span>     <!-- Replace with your rent -->
+      </div>
+      <div class="hero-buttons">
+        <a href="#video-tour" class="btn btn-primary">Take Virtual Tour</a>
+        <a href="#enquire" class="btn btn-outline">Enquire Now</a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ========================================
+       VIDEO TOUR SECTION
+  ======================================== -->
+  <section class="section" id="video-tour">
+    <div class="container">
+      <h2 class="section-title">Take a Virtual Tour</h2>
+      <p class="section-subtitle">
+        The apartment is booked currently, but you can still explore it virtually. Recorded on 24th June, 2026.
+      </p>
+
+      <!-- 
+        REPLACE the src below with your YouTube or Vimeo embed link.
+        YouTube embed format:  https://www.youtube.com/embed/YOUR_VIDEO_ID
+        Vimeo embed format:    https://player.vimeo.com/video/YOUR_VIDEO_ID
+      -->
+      <div class="video-wrapper">
+        <iframe
+          src="https://player.vimeo.com/video/1203796564?title=0&amp;byline=0&amp;portrait=0&amp;badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479"
+          width="400"
+          height="300"
+          frameborder="0"
+          allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          title="1782151061070228"
+        ></iframe>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ========================================
+       PHOTO GALLERY SECTION
+  ======================================== -->
+  <section class="section section-tinted" id="photos">
+    <div class="container">
+      <h2 class="section-title">Photo Tour</h2>
+      <p class="section-subtitle">
+        The property comes exactly like this!
+      </p>
+
+      <!--
+        Click any room cover to open a full gallery for that space.
+        Update the image URLs below with your own property photos.
+      -->
+      <div class="gallery-grid">
+
+        <figure class="gallery-item gallery-item--large" data-space="livingRoom">
+          <img src="https://res.cloudinary.com/dmahbunml/image/upload/v1782223773/Living_Room_-_Apartment_Overview_fxn9mi.jpg" alt="Living Room cover photo" />
+          <figcaption>Living Room</figcaption>
+        </figure>
+
+        <figure class="gallery-item" data-space="kitchen">
+          <img src="https://res.cloudinary.com/dmahbunml/image/upload/v1782223771/Kitchen_1_fvxmkm.jpg" alt="Kitchen cover photo" />
+          <figcaption>Kitchen</figcaption>
+        </figure>
+
+        <figure class="gallery-item" data-space="bedroom1">
+          <img src="https://res.cloudinary.com/dmahbunml/image/upload/v1782223765/Bedroom_1A_mpw6ei.jpg" alt="Bedroom 1 cover photo" />
+          <figcaption>Bedroom 1</figcaption>
+        </figure>
+
+        <figure class="gallery-item" data-space="bedroom2">
+          <img src="https://res.cloudinary.com/dmahbunml/image/upload/v1782223763/Bedroom_2A_ytsbhs.jpg" alt="Bedroom 2 cover photo" />
+          <figcaption>Bedroom 2</figcaption>
+        </figure>
+
+        <figure class="gallery-item" data-space="terrace">
+          <img src="https://res.cloudinary.com/dmahbunml/image/upload/v1782223781/Terrace_mrkrh3.jpg" alt="Terrace cover photo" />
+          <figcaption>Terrace</figcaption>
+        </figure>
+
+        <figure class="gallery-item gallery-item--large" data-space="balcony">
+          <img src="https://res.cloudinary.com/dmahbunml/image/upload/v1782223766/Balcony_kbdcz1.jpg" alt="Balcony cover photo" />
+          <figcaption>Balcony</figcaption>
+        </figure>
+
+      </div>
+
+      <!-- Lightbox Overlay -->
+      <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightboxClose" aria-label="Close">&times;</button>
+        <button class="lightbox-prev" id="lightboxPrev" aria-label="Previous">&#8249;</button>
+        <button class="lightbox-next" id="lightboxNext" aria-label="Next">&#8250;</button>
+        <img src="" alt="" class="lightbox-img" id="lightboxImg" />
+        <p class="lightbox-caption" id="lightboxCaption"></p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ========================================
+       AMENITIES SECTION
+  ======================================== -->
+  <section class="section" id="amenities">
+    <div class="container">
+      <p class="section-eyebrow">What's included</p>
+      <h2 class="section-title">Amenities & Details</h2>
+      <p class="section-subtitle">Everything you need to live comfortably from day one.</p>
+
+      <!--
+        Edit the amenity items below to match your actual property.
+        You can change the emoji icon, title, and description freely.
+      -->
+      <div class="amenities-grid">
+
+        <div class="amenity-card">
+          <div class="amenity-icon">🛏️</div>
+          <h3>Fully-Furnished</h3>
+          <p>Includes double-beds, wardrobes, dining table, sofa-table set, refrigerator, and fully equipped kitchen. Ready to move in!</p>
+        </div>
+
+        <div class="amenity-card">
+          <div class="amenity-icon">❄️</div>
+          <h3>Air Conditioning</h3>
+          <p>Both bedrooms are air-conditioned!</p>
+        </div>
+
+        <div class="amenity-card">
+          <div class="amenity-icon">👔</div>
+          <h3>Washing Machine</h3>
+          <p>Washing machine available on the terrace. Do your laundry and hang clothes in the open terrace area.</p>
+        </div>
+
+        <div class="amenity-card">
+          <div class="amenity-icon">🛒</div>
+          <h3>Shops & Groceries</h3>
+          <p>There are multiple shops, grocery stores, stationary and pharmacies nearby. There is also a Blinkit store right next door!</p>
+        </div>
+
+        <div class="amenity-card">
+          <div class="amenity-icon">🚈</div>
+          <h3>Metro and Connectivity</h3>
+          <p>Malviya Nagar (Yellow Line) and Chirag Delhi (Magenta Line) are about 3Kms and 10 mins away. Bus stops are also nearby.</p>
+        </div>
+
+        <div class="amenity-card">
+          <div class="amenity-icon">🏘️</div>
+          <h3>Neighbourhood</h3>
+          <p>The neighbourhood is peaceful and safe. Mostly occupied by families. Not a posh area, but very comfortable and convenient for daily living.</p>
+        </div>
+
+        <div class="amenity-card">
+          <div class="amenity-icon">🌿</div>
+          <h3>Balcony & Terrace</h3>
+          <p>Comfy balcony and beautiful green terrace for relaxing and enjoying the outdoors.</p>
+        </div>
+
+        <div class="amenity-card">
+          <div class="amenity-icon">🤜🤛</div>
+          <h3>No Restrictions!</h3>
+          <p>I am an Airbnb Superhost and have hosted many guests. No restrictions on pets, visitors, or anything else!</p>
+        </div>
+
+        <div class="amenity-card">
+          <div class="amenity-icon">✨</div>
+          <h3>Conveniences</h3>
+          <p>There are maids available for cleaning. We also have a trash disposal service. We also have a really good and affordable cloud kitchen nearby!</p>
+        </div>
+
+        <div class="amenity-card">
+          <div class="amenity-icon">🅿️</div>
+          <h3>Parking</h3>
+          <p>We have 2-wheeler parking in the building. There is a paid municipal parking lot nearby for cars.</p>
+        </div>
+      </div>
+
+      <!-- Property Details Table -->
+      <div class="details-table-wrapper">
+        <h3 class="details-table-title">Property at a Glance</h3>
+        <table class="details-table">
+          <tbody>
+            <tr><td>Type</td><td>2 BHK Apartment</td></tr>          <!-- Edit -->
+            <tr><td>Floor</td><td>3rd of 5</td></tr>               <!-- Edit -->
+            <tr><td>Area</td><td>950 sq ft</td></tr>       <!-- Edit -->
+            <tr><td>Facing</td><td>North</td></tbody>                  <!-- Edit -->
+            <tr><td>Monthly Rent</td><td>₹40,000</td></tr>          <!-- Edit -->
+            <tr><td>Security Deposit</td><td>₹40,000</td></tr> <!-- Edit -->
+            <tr><td>Electricity Charges</td><td>₹8/unit Electricity (There is a meter installed)</td></tr>   <!-- Edit -->
+            <tr><td>Available From</td><td>August 1</td></tr>   <!-- Edit -->
+            <tr><td>Minimum Duration</td><td>None really. Would host the longer stays!</td></tr> <!-- Edit -->
+          </tbody>
+        </table>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ========================================
+       ENQUIRY FORM SECTION
+  ======================================== -->
+  <section class="section section-tinted" id="enquire">
+    <div class="container container--narrow">
+      <h2 class="section-title">Enquire About This Apartment</h2>
+      <p class="section-subtitle">
+        I receive multiple reservation requests every week. Please fill out the form below and text me the details!
+      </p>
+
+      <form class="enquiry-form" id="enquiryForm" novalidate>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Name *</label>
+            <input type="text" id="name" name="name" placeholder="Your full name" required />
+          </div>
+          <div class="form-group">
+            <label for="moveInWeek">Preferred move-in week</label>
+            <select id="moveInWeek" name="moveInWeek" required>
+              <option value="">Select week</option>
+              <option value="Week 1 – Aug 2026">Week 1 – Aug 2026</option>
+              <option value="Week 2 – Aug 2026">Week 2 – Aug 2026</option>
+              <option value="Week 3 – Aug 2026">Week 3 – Aug 2026</option>
+              <option value="Week 4 – Aug 2026">Week 4 – Aug 2026</option>
+              <option value="Week 1 – Sep 2026">Week 1 – Sep 2026</option>
+              <option value="Week 2 – Sep 2026">Week 2 – Sep 2026</option>
+              <option value="Week 3 – Sep 2026">Week 3 – Sep 2026</option>
+              <option value="Week 4 – Sep 2026">Week 4 – Sep 2026</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-row">
+          
+          <div class="form-group">
+            <label for="duration">Duration of stay</label>
+            <select id="duration" name="duration" required>
+              <option value="">Select duration</option>
+              <option value="6 months">6 months</option>
+              <option value="1 year">1 year</option>
+              <option value="2 years">2 years</option>
+              <option value="2+ years">2+ years</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="people">Number of people</label>
+            <select id="people" name="people">
+              <option value="">Select people</option>
+              <option value="1">1</option>
+              <option value="2">2</option>
+              <option value="3">3</option>
+              <option value="4">4</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label>Renting</label>
+            <div class="radio-group">
+              <label><input type="radio" name="rentType" value="Entire flat" checked /> Entire flat</label>
+              <label><input type="radio" name="rentType" value="Room only" /> Room only</label>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="intro">Brief introduction</label>
+          <textarea id="intro" name="intro" rows="4" placeholder="What do you do, where do you work or live, and what brings you here?"></textarea>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Additional message (Optional)</label>
+          <textarea id="message" name="message" rows="4" placeholder="Any other details or preferences?"></textarea>
+        </div>
+
+        <button id="sendEnquiryBtn" type="button" class="btn btn-primary btn-full">Send Enquiry on Whatsapp</button>
+
+        <!-- Success message (hidden by default) -->
+        <div class="form-success" id="formSuccess">
+          ✅ Thank you! We've received your enquiry and will reach out within 24 hours.
+        </div>
+
+      </form>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
